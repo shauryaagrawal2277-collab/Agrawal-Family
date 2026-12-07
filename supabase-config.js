@@ -1,4 +1,4 @@
 // Paste your Supabase project URL and anon/public key here.
 // Never put the service_role key in this file.
-window.SUPABASE_URL = 'https://dafjnigvbhsmknznejvm.supabase.co';
+window.SUPABASE_URL = 'https://dafjnigvbhsmknznejvm.supabase.co/rest/v1/';
 window.SUPABASE_ANON_KEY = 'sb_publishable_JskTkNEry-6FNTC5mwVSGg_ijujbfaS';
